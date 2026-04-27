@@ -1,0 +1,15 @@
+{
+  "deal_id": "SYN_ACQ_20260101",
+  "target_ticker": "SYN",
+  "acquirer_ticker": "ACQ",
+  "target_name": "Synthetic Target",
+  "acquirer_name": "Synthetic Acquirer",
+  "archetype": "strategic_friendly_cash",
+  "structure": "cash",
+  "cash_consideration": 100.0,
+  "exchange_ratio": 0.0,
+  "announce_date": "2026-01-01",
+  "expected_close": "2026-06-01",
+  "unaffected_price": 70.0,
+  "notes": "{\"market_data\":{\"target_price\":95.0,\"as_of\":\"2026-04-25\"}}"
+}

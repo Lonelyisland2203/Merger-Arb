@@ -1,0 +1,1 @@
+"""Pure financial math helpers."""
